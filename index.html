@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MODERN WATCH | 流行に追い越されない、一生モノのデジタル</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700;900&display=swap');
+        
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+            scroll-behavior: smooth;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #ffffff 0%, #a1a1a1 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-bg {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.7), rgba(10,10,10,1)), url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1999&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .cta-button {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.2);
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            overflow: hidden;
+        }
+
+        .section-fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .section-fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .img-hover {
+            transition: transform 0.5s ease;
+        }
+        .img-hover:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-black tracking-tighter uppercase italic">Modern Watch</div>
+            <a href="#cta" class="bg-white text-black px-6 py-2 rounded-full text-sm font-bold hover:bg-gray-200 transition">購入する</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden hero-bg">
+        <div class="container mx-auto px-6 text-center z-10">
+            <h1 class="text-5xl md:text-8xl font-black mb-6 leading-tight tracking-tighter">
+                流行に、<br><span class="gradient-text">追い越されない。</span>
+            </h1>
+            <p class="text-gray-200 text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed font-light">
+                5年後も、10年後も、あなたの右腕に馴染む一線を。<br>
+                「使いやすさ」と「不変のデザイン」の融合。
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#cta" class="cta-button bg-white text-black px-10 py-4 rounded-full text-lg font-bold">今すぐ手に入れる</a>
+                <a href="#concept" class="px-10 py-4 rounded-full text-lg font-bold border border-white/20 bg-black/30 backdrop-blur-sm hover:bg-white/10 transition text-white">詳細を見る</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem & Agitation Section (PASONA: P, A) -->
+    <section id="concept" class="py-24 bg-[#0a0a0a]">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto section-fade-in">
+                <h2 class="text-3xl md:text-5xl font-bold mb-16 text-center">結局、一番使っているのは<br>こういう時計だった。</h2>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="card rounded-3xl group">
+                        <div class="h-64 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1508685096489-7aac291bd5b3?q=80&w=1000&auto=format&fit=crop" alt="充電中の時計" class="w-full h-full object-cover img-hover">
+                        </div>
+                        <div class="p-8">
+                            <i class="fa-solid fa-battery-exclamation text-3xl mb-4 text-white"></i>
+                            <h3 class="text-2xl font-bold mb-3">充電に追われる毎日</h3>
+                            <p class="text-gray-400 leading-relaxed">スマートウォッチは便利。でも、毎日の充電、OSのアップデート、通知の嵐…時計に「管理」されていませんか？</p>
+                        </div>
+                    </div>
+                    <div class="card rounded-3xl group">
+                        <div class="h-64 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?q=80&w=1000&auto=format&fit=crop" alt="古い時計" class="w-full h-full object-cover img-hover">
+                        </div>
+                        <div class="p-8">
+                            <i class="fa-solid fa-clock-rotate-left text-3xl mb-4 text-white"></i>
+                            <h3 class="text-2xl font-bold mb-3">流行という名の寿命</h3>
+                            <p class="text-gray-400 leading-relaxed">奇抜なデザイン、過剰な機能。買ったその日は良くても、一年後には古く見えてしまう。それは本当に「良い買い物」でしょうか。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section (PASONA: So) -->
+    <section class="py-24 bg-white text-black">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <div class="md:w-1/2 section-fade-in">
+                    <span class="text-sm font-bold uppercase tracking-widest text-gray-400">The Solution</span>
+                    <h2 class="text-4xl md:text-6xl font-black mt-4 mb-8 leading-tight">デジタルなのに一生モノ。<br>MODERN WATCH</h2>
+                    <ul class="space-y-8">
+                        <li class="flex items-start gap-5">
+                            <div class="bg-black text-white p-3 rounded-2xl mt-1"><i class="fa-solid fa-fingerprint text-xl"></i></div>
+                            <div>
+                                <h4 class="font-bold text-2xl">説明書のいらない直感操作</h4>
+                                <p class="text-gray-600">時刻を知る。ただそれだけの動作を極限までシンプルに。20代の活動的な毎日にも、40代の落ち着いた日常にも、ストレスなく寄り添います。</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-5">
+                            <div class="bg-black text-white p-3 rounded-2xl mt-1"><i class="fa-solid fa-universal-access text-xl"></i></div>
+                            <div>
+                                <h4 class="font-bold text-2xl">シーンを選ばないミニマリズム</h4>
+                                <p class="text-gray-600">どんなファッションにも馴染む、究極のシルエット。Tシャツスタイルからフォーマルなスーツまで、あなたの品格を一段引き上げます。</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 section-fade-in">
+                     <div class="relative group">
+                        <div class="absolute -inset-4 bg-gray-200 rounded-[3rem] blur-xl opacity-50 group-hover:opacity-100 transition duration-1000"></div>
+                        <img src="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?q=80&w=1000&auto=format&fit=crop" alt="モダンな時計のアップ" class="relative rounded-[3rem] shadow-2xl w-full object-cover h-[500px]">
+                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Features Gallery -->
+    <section class="py-24 bg-[#0a0a0a]">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 section-fade-in">
+                <div class="relative h-96 overflow-hidden rounded-3xl card border-none">
+                    <img src="https://images.unsplash.com/photo-1434493566906-db97d0f5bd55?q=80&w=1000&auto=format&fit=crop" alt="アウトドアでの使用" class="w-full h-full object-cover opacity-60">
+                    <div class="absolute bottom-6 left-6">
+                        <h4 class="text-xl font-bold">10気圧防水</h4>
+                        <p class="text-sm text-gray-300">アクティブな休日も、そのまま。</p>
+                    </div>
+                </div>
+                <div class="relative h-96 overflow-hidden rounded-3xl card border-none md:mt-12">
+                    <img src="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?q=80&w=1000&auto=format&fit=crop" alt="ディテール" class="w-full h-full object-cover opacity-60">
+                    <div class="absolute bottom-6 left-6">
+                        <h4 class="text-xl font-bold">航空宇宙グレード素材</h4>
+                        <p class="text-sm text-gray-300">驚くほど軽く、圧倒的にタフ。</p>
+                    </div>
+                </div>
+                <div class="relative h-96 overflow-hidden rounded-3xl card border-none">
+                    <img src="https://images.unsplash.com/photo-1495856458515-0637185db551?q=80&w=1000&auto=format&fit=crop" alt="夜間の視認性" class="w-full h-full object-cover opacity-60">
+                    <div class="absolute bottom-6 left-6">
+                        <h4 class="text-xl font-bold">暗闇での視認性</h4>
+                        <p class="text-sm text-gray-300">どんな光の下でも、一瞬で読める。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specifications -->
+    <section class="py-24 bg-[#111]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center">信頼のスペック</h2>
+            <div class="max-w-3xl mx-auto border border-white/10 rounded-3xl overflow-hidden shadow-2xl">
+                <div class="grid grid-cols-2 border-b border-white/10">
+                    <div class="p-6 bg-white/5 font-bold">駆動方式</div>
+                    <div class="p-6">超省電力クオーツ（電池寿命 約7年）</div>
+                </div>
+                <div class="grid grid-cols-2 border-b border-white/10">
+                    <div class="p-6 bg-white/5 font-bold">ケース素材</div>
+                    <div class="p-6">航空宇宙グレード 高耐衝撃ポリマー</div>
+                </div>
+                <div class="grid grid-cols-2 border-b border-white/10">
+                    <div class="p-6 bg-white/5 font-bold">風防</div>
+                    <div class="p-6">サファイアコーティング強化ガラス</div>
+                </div>
+                <div class="grid grid-cols-2">
+                    <div class="p-6 bg-white/5 font-bold">保証</div>
+                    <div class="p-6">3年間メーカー国内保証</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Narrow down & Action (PASONA: N, A) -->
+    <section id="cta" class="py-32 relative overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?q=80&w=2001&auto=format&fit=crop" alt="背景" class="w-full h-full object-cover opacity-20">
+        </div>
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <div class="section-fade-in">
+                <span class="inline-block px-4 py-1 bg-white/10 border border-white/30 rounded-full text-sm mb-6 backdrop-blur-md">限定生産モデル</span>
+                <h2 class="text-5xl md:text-7xl font-black mb-8 tracking-tighter">一生モノの相棒を、<br>その右腕に。</h2>
+                <p class="text-xl text-gray-300 mb-12 max-w-xl mx-auto">
+                    現在、品質維持のため月間100本のみの生産となっております。在庫がなくなり次第、翌月まで予約受付となります。
+                </p>
+                <div class="bg-white text-black p-12 rounded-[3.5rem] max-w-2xl mx-auto shadow-2xl scale-100 hover:scale-[1.02] transition duration-500">
+                    <div class="text-sm font-bold text-gray-400 mb-2 uppercase tracking-widest">Special Launch Price</div>
+                    <div class="text-6xl font-black mb-8 tracking-tight">¥29,800 <span class="text-sm font-normal text-gray-400">/ Tax incl.</span></div>
+                    <button onclick="purchase()" class="w-full py-6 bg-black text-white rounded-2xl text-xl font-bold shadow-xl hover:bg-gray-800 transition active:scale-95">
+                        今すぐ購入する
+                    </button>
+                    <div class="mt-6 flex flex-wrap justify-center gap-6 text-xs text-gray-500 font-bold uppercase">
+                        <span class="flex items-center gap-1"><i class="fa-solid fa-truck-fast"></i> 全国送料無料</span>
+                        <span class="flex items-center gap-1"><i class="fa-solid fa-rotate-left"></i> 30日間返品OK</span>
+                        <span class="flex items-center gap-1"><i class="fa-solid fa-shield-check"></i> 3年間保証</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/10 text-center text-gray-600">
+        <div class="mb-6 uppercase font-black tracking-widest text-white italic">Modern Watch</div>
+        <div class="flex justify-center gap-8 mb-8 text-lg">
+            <a href="#" class="hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="hover:text-white transition"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="hover:text-white transition"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+        <div class="text-xs tracking-widest uppercase">
+            &copy; 2024 MODERN WATCH Japan. Crafted for longevity.
+        </div>
+    </footer>
+
+    <!-- Custom Modal -->
+    <div id="modal" class="fixed inset-0 z-[100] flex items-center justify-center hidden">
+        <div class="absolute inset-0 bg-black/90 backdrop-blur-md"></div>
+        <div class="bg-white text-black p-12 rounded-[3rem] relative z-10 max-w-sm w-full text-center shadow-2xl">
+            <div class="w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                <i class="fa-solid fa-check text-4xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4">カートに追加しました</h3>
+            <p class="text-gray-500 mb-8 leading-relaxed">これより決済画面へ移動します。<br>ご注文確定まであと一歩です。</p>
+            <button onclick="closeModal()" class="w-full py-4 bg-black text-white rounded-xl font-bold hover:bg-gray-800 transition">決済画面へ進む</button>
+        </div>
+    </div>
+
+    <script>
+        // Scroll Animation Observer
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.section-fade-in').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Simple Purchase Simulation
+        function purchase() {
+            const modal = document.getElementById('modal');
+            modal.classList.remove('hidden');
+            // Prevent body scroll
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('modal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+    </script>
+</body>
+</html>
